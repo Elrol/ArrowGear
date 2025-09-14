@@ -1,0 +1,30 @@
+# Ignore everything
+/*
+
+# Folders
+!/gradle
+!/src
+!/.github
+
+# Files
+!/.gitattributes
+!/.gitignore
+!/.editorconfig
+!/build.gradle
+!/build.gradle.kts
+!/checkstyle.xml
+!/gradle.properties
+!/gradlew
+!/gradlew.bat
+!/HEADER
+!/LICENSE
+!/README.md
+!/settings.gradle
+!/settings.gradle.kts
+!/proguard.conf
+
+!/minecraft
+!/junit
+
+# MacOS junk files
+.DS_Store
