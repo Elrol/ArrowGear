@@ -2,6 +2,7 @@ package dev.elrol.arrow.gear;
 
 import com.cobblemon.mod.common.api.Priority;
 import com.cobblemon.mod.common.api.events.CobblemonEvents;
+import dev.elrol.arrow.ArrowCore;
 import dev.elrol.arrow.api.events.ArrowEvents;
 import dev.elrol.arrow.api.events.RefreshCallback;
 import dev.elrol.arrow.gear.libs.GearConstants;
@@ -26,6 +27,7 @@ public class ArrowGear implements ModInitializer {
         CONFIG = CONFIG.load();
 
         registerEvents();
+        ArrowCore.registerMod(GearConstants.MODID);
     }
 
     private void registerEvents() {

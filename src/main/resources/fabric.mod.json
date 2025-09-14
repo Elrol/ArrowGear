@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "id": "arrowmmo",
+  "id": "arrowgear",
   "version": "${version}",
-  "name": "ArrowMMO",
+  "name": "ArrowGear",
   "description": "A server mod for the Project: Zen server",
   "authors": [
     "Elrol"

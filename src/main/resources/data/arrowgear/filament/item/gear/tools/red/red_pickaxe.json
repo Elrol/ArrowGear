@@ -1,0 +1,10 @@
+{
+  "id": "arrow:red_pickaxe",
+  "vanillaItem": "minecraft:netherite_pickaxe",
+  "itemResource":{
+    "models": {
+      "default": "arrowgear:item/custom/gear/tools/red/red_pickaxe"
+    }
+  },
+  "group": "arrow:red"
+}

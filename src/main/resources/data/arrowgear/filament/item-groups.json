@@ -1,0 +1,17 @@
+[
+  {
+    "id": "arrow:templates",
+    "item": "arrow:rocket_gear_smithing_template",
+    "literal": "<c:aqua>Templates"
+  },
+  {
+    "id": "arrow:rocket",
+    "item": "arrow:rocket_helmet_m",
+    "literal": "<c:aqua>Rocket Gear"
+  },
+  {
+    "id": "arrow:red",
+    "item": "arrow:red_diamond_pickaxe",
+    "literal": "<c:aqua>Red Gear"
+  }
+]

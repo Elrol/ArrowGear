@@ -1,0 +1,62 @@
+{
+  "id": "arrow:rocket_helmet_m",
+  "vanillaItem": "minecraft:paper",
+  "itemTags": [
+    "enchantable/head_armor",
+    "enchantable/armor",
+    "enchantable/durability"
+  ],
+  "itemResource": {
+    "models": {
+      "default": "arrowgear:item/custom/gear/armor/rocket/helmet_m"
+    }
+  },
+  "properties": {
+    "fireResistant": true,
+    "durability": 509,
+    "stackSize": 1
+  },
+  "components": {
+    "minecraft:attribute_modifiers": {
+      "modifiers": [
+        {
+          "type": "generic.armor",
+          "amount": 4.0,
+          "operation": "add_value",
+          "slot": "head",
+          "id": "arrow:head"
+        },
+        {
+          "type": "generic.armor_toughness",
+          "amount": 4.0,
+          "operation": "add_value",
+          "slot": "head",
+          "id": "arrow:head"
+        },
+        {
+          "type": "generic.knockback_resistance",
+          "amount": 0.2,
+          "operation": "add_value",
+          "slot": "head",
+          "id": "arrow:head"
+        }
+      ]
+    },
+    "minecraft:damage_resistant": {
+      "types": "#minecraft:is_fire"
+    },
+    "minecraft:rarity": "epic"
+  },
+  "behaviour": {
+    "armor": {
+      "slot": "head"
+    },
+    "enchantable": {
+      "value": 20
+    },
+    "repairable": {
+      "items": ["minecraft:netherite_ingot"]
+    }
+  },
+  "group": "arrow:rocket"
+}

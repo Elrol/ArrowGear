@@ -1,0 +1,23 @@
+{
+  "item.arrow.aqua_gear_smithing_template":                 "Smithing Template",
+  "item.arrow.flare_gear_smithing_template":                "Smithing Template",
+  "item.arrow.galactic_gear_smithing_template":             "Smithing Template",
+  "item.arrow.magma_gear_smithing_template":                "Smithing Template",
+  "item.arrow.plasma_gear_smithing_template":               "Smithing Template",
+  "item.arrow.rainbow_rocket_gear_smithing_template":       "Smithing Template",
+  "item.arrow.red_gear_smithing_template":                  "Smithing Template",
+  "item.arrow.rocket_gear_smithing_template":               "Smithing Template",
+  "item.arrow.star_gear_smithing_template":                 "Smithing Template",
+  "item.arrow.yell_gear_smithing_template":                 "Smithing Template",
+
+  "item.arrow.rocket_helmet_m": "Rocket Hat",
+  "item.arrow.rocket_helmet_f": "Rocket Hat",
+  "item.arrow.rocket_chestplate_m": "Rocket Uniform",
+  "item.arrow.rocket_chestplate_f": "Rocket Uniform",
+  "item.arrow.rocket_leggings_m": "Rocket Pants",
+  "item.arrow.rocket_leggings_f": "Rocket Skirt",
+  "item.arrow.rocket_boots_m": "Rocket Shoes",
+  "item.arrow.rocket_boots_f": "Rocket Shoes",
+
+  "item.arrow.red_pickaxe": "Red Pickaxe"
+}
